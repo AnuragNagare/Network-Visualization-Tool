@@ -190,91 +190,10 @@ batch_size = 128  # Increase from 64
 learning_rate = 0.001  # Modify optimizer lr
 ```
 
-## 🌐 Deployment
 
-### Deploy on Heroku
-1. Create `Procfile`:
-   ```
-   web: gunicorn new:app
-   ```
 
-2. Deploy:
-   ```bash
-   heroku login
-   heroku create your-app-name
-   git push heroku main
-   ```
+Uploading Recording 2026-02-14 225018.mp4…
 
-### Deploy on AWS/Google Cloud
-1. Use Docker:
-   ```bash
-   docker build -t nn-viz .
-   docker run -p 5000:5000 nn-viz
-   ```
 
-2. Push to cloud registry and deploy
 
-## 📋 Requirements
 
-See `requirements.txt`:
-```
-Flask==2.3.0
-torch==2.0.0
-torchvision==0.15.0
-numpy==1.24.0
-Pillow==9.5.0
-matplotlib==3.7.0
-```
-
-## 🐛 Troubleshooting
-
-### Port 5000 already in use
-```bash
-# Change port in new.py
-app.run(port=5001)
-```
-
-### CUDA not available (GPU)
-The app automatically falls back to CPU - no changes needed
-
-### Model training is slow
-- Use GPU (CUDA): Install `torch` with CUDA support
-- Reduce `batch_size` in code
-- Reduce number of `epochs`
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE)
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 👨‍💻 Author
-
-Your Name - Full Stack AI/ML Developer
-
-## 🙏 Acknowledgments
-
-- MNIST Dataset by Yann LeCun
-- PyTorch team for excellent deep learning framework
-- Flask community for the lightweight web framework
-- All contributors and users!
-
-## 📞 Support
-
-Have questions or issues? 
-- Open an issue on GitHub
-- Check existing issues for solutions
-- Email: your.email@example.com
-
----
-
-**⭐ If you found this project helpful, please star it on GitHub!**
-
-Made with ❤️ for the AI/ML community
